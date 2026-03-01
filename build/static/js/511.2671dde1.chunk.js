@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkproject=self.webpackChunkproject||[]).push([[511],{511:(e,i,n)=>{n.r(i),n.d(i,{default:()=>c});n(43);var s=n(579);const c=function(){return(0,s.jsxs)("div",{className:"container",children:[(0,s.jsx)("h2",{children:"Admin Panel"}),(0,s.jsx)("p",{children:"This section is simplified. Poll creation will be implemented soon."})]})}}}]);
+//# sourceMappingURL=511.2671dde1.chunk.js.map

@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkproject=self.webpackChunkproject||[]).push([[106],{106:(e,s,o)=>{o.r(s),o.d(s,{default:()=>c});o(43);var a=o(579);const c=()=>(0,a.jsx)("footer",{className:"footer",children:(0,a.jsxs)("div",{className:"copy-info",children:[(0,a.jsx)("h6",{className:"version",children:"Version: Coming Soon"}),(0,a.jsx)("h6",{className:"last",children:"Available Soon"}),(0,a.jsx)("h6",{className:"copyright",children:"\xa9 Copyright 2026 VoteForChange. All Rights Reserved."})]})})}}]);
+//# sourceMappingURL=106.6b283510.chunk.js.map

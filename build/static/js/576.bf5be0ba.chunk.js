@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkproject=self.webpackChunkproject||[]).push([[576],{576:(e,c,r)=>{r.r(c),r.d(c,{default:()=>n});r(43);var s=r(579);const n=function(){return(0,s.jsxs)("div",{className:"container",children:[(0,s.jsx)("h2",{children:"Features"}),(0,s.jsx)("p",{children:"Secure \u2013 Swift \u2013 Simple"})]})}}}]);
+//# sourceMappingURL=576.bf5be0ba.chunk.js.map

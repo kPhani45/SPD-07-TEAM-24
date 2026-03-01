@@ -1,0 +1,2 @@
+.spinner-container{align-items:center;display:flex;height:100vh;justify-content:center}.spinner{animation:spin 1s linear infinite;border:8px solid #f3f3f3;border-radius:50%;border-top-color:#3498db;height:60px;width:60px}@keyframes spin{0%{transform:rotate(0deg)}to{transform:rotate(1turn)}}.app-container{display:flex;flex-direction:column;min-height:100vh}.content-wrap{flex:1 1}
+/*# sourceMappingURL=main.14c3ec85.css.map*/
